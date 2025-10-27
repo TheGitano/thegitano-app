@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom globals */
+:root{
+  --accent:#f6c36b;
+}
+html,body,#__next{height:100%}
+body{
+  @apply bg-gitanoBg text-gray-100 antialiased;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+a{color:var(--accent)}
